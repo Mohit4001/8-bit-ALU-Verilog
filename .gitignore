@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Icarus Verilog compiled output
+*.vvp
+
+# Simulation waveform
+*.vcd
+
+# Backup files
+*.bak
+*.tmp
+
+# VS Code
+.vscode/settings.json
